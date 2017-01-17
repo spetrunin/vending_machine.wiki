@@ -23,7 +23,8 @@ So almost no dependencies, plain project structure, no DB. Due to simple task, t
 Part of edge case checks like negative numbers check also was omitted.
 
 ### If you had time to continue your work and finish the vending, how would you prioritize it.
-First of all, API should start to use real data coming from the database - this will help to avoid sharing objects via memory. After having that I will focus on adding auth and admin functions
+First of all, API should start to use real data coming from the database - this will help to avoid sharing objects via memory. After having that I will focus on adding auth and admin functions.
+Also project will need to be covered with tests.
 
 ### What isn't clear to you?
 * how to administrate vending machine

@@ -25,4 +25,11 @@ No other dependencies were introduced except standard library
 I choose to implement 2 user-facing features like loading money and getting the products.
 Aside money calculations those features are core functionality of system
 #### skipped functions
-Things like administration of machine, loading money and adding products were omitted as they require hardware and process knowledge
+Things like administration of machine, loading money and adding products were omitted as they require hardware and process knowledge. Also, authorization path of API was omitted to simplify process of interaction/
+
+### What were your design/architecture considerations?
+The main goal was to implement clean and simple structure.
+So almost no dependencies, plain project structure, no DB. Due to simple task, there is no usage of Go specific features like goroutines
+
+### If you had time to continue your work and finish the vending, how would you prioritize it.
+First of all, API should start to use real data coming from the database - this will help to avoid sharing objects via memory. After having that I will focus on adding auth and admin functions

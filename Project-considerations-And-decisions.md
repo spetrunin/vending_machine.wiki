@@ -19,11 +19,18 @@ Things like administration of machine, loading money and adding products were om
 
 ### What were your design/architecture considerations?
 The main goal was to implement clean and simple structure.
-So almost no dependencies, plain project structure, no DB. Due to simple task, there is no usage of Go specific features like goroutines
+So almost no dependencies, plain project structure, no DB. Due to simple task, there is no usage of Go specific features like goroutines.
+Part of edge case checks like negative numbers check also was omitted.
 
 ### If you had time to continue your work and finish the vending, how would you prioritize it.
 First of all, API should start to use real data coming from the database - this will help to avoid sharing objects via memory. After having that I will focus on adding auth and admin functions
 
 ### What isn't clear to you?
+* how to administrate vending machine
+* how hardware works
+* how cashback should be implemented in case it should be present
 
 ### Which assumptions are you making because of lacking information?
+* User could add any amount of money - there is no restrictions for the banknotes
+* After load money user could buy any amount of products one by one in case enough of money and products
+* Cashback is manual and returns all money from deposit

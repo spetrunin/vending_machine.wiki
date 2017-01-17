@@ -3,10 +3,14 @@
 * price
 * type
 
+**StorageItem** - stores product and its available count
+* Product
+* Amount
+
 **MoneyStorage** – money storage
-* user deposit
-* available cash-back amount
+* moneyAmount
+* userDeposit
 
-**ProductStorage** – goods storage
-
-**Dispenser** - machine for dispense goods
+**Dispenser** – machine for dispense goods
+* MoneyStorage instance
+* products list

@@ -7,3 +7,22 @@ Document your thinking (either in a PR or an Issue)
 Open issues with any questions you have.
 * What isn't clear to you?
 * Which assumptions are you making because of lacking information?
+
+### Why did you choose the frameworks and libraries you did?
+
+**Web server library** - "Echo"
+
+It was chosen due to simplicity. Echo contains all that could be needed at the first time and do not introduce any heavy dependencies or features like hot reload
+
+**Package manager** - Glide
+
+Easy to use, has ability to lock versions, pretty similar to ruby bundler, supports vendor folder
+
+No other dependencies were introduced except standard library
+
+### What functionality did you choose to focus on? To omit? Why?
+#### implemented functions
+I choose to implement 2 user-facing features like loading money and getting the products.
+Aside money calculations those features are core functionality of system
+#### skipped functions
+Things like administration of machine, loading money and adding products were omitted as they require hardware and process knowledge

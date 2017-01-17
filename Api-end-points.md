@@ -1,3 +1,45 @@
+## Deposit
+### Get deposit query
+|  |  |
+|---|---|
+| Request type: | **get** |
+| Url |  **localhost:1323/api/deposit** |
+
+Response
+```json
+{
+  "amount": 0
+}
+```
+
+### Make deposit query
+|  |  |
+|---|---|
+| Request type: | **post** |
+| Url |  **localhost:1323/api/deposit** |
+| Json | { "deposit": 2 } |
+
+Response
+```json
+{
+  "amount": 2
+}
+```
+
+### Make cashback query
+|  |  |
+|---|---|
+| Request type: | **delete** |
+| Url |  **localhost:1323/api/deposit** |
+
+Response
+```json
+{
+  "amount": 0,
+  "cashback": 2
+}
+```
+
 ## Products
 ### Products list query
 

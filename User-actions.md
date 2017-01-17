@@ -1,8 +1,13 @@
 # User Actions
-### Add money:
-bad banknote
-### Choose product:
-* get product in case of enough money
+### With money:
+* add deposit
+* check deposit amount
+* make cash back
+### With products:
+* get product list
+* buy product
+
+#### possible errors when buy product
 * not enough products
-* no cash-back available
-### get cash-back (automatic/manual)
+* not enough money
+* no such product
